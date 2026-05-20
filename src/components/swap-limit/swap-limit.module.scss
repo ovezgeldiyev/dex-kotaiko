@@ -1,0 +1,131 @@
+@use "@/assets/css/components/1-main/mixin" as *;
+.item {
+  padding: 17px 16px 33px 16px;
+  background: linear-gradient(226.05deg, #141440 -36.67%, #000318 117.42%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: inset 4px 4px 14px rgba(0, 85, 243, 0.25),
+    inset -2px -2px 2px #357cff50, inset 2px 2px 2px #357cff50;
+  border-radius: 16px;
+  margin-bottom: 4px;
+  min-height: 160px;
+  &:last-child {
+    margin: 0;
+  }
+  &__action {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    &:last-child {
+      margin: 0;
+    }
+    p {
+      font-family: var(--geist-font);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 150%;
+      color: #8e8e9a;
+    }
+  }
+  &__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba($color: #30364a, $alpha: 0.5);
+  }
+  &__action {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    &-icon {
+      width: 20px;
+      height: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      svg {
+        width: 100%;
+        height: 100%;
+      }
+    }
+    &-label {
+      display: flex;
+      align-items: center;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 17px;
+      letter-spacing: -0.03em;
+      color: rgba(250, 250, 251, 0.5);
+      span {
+        display: flex;
+        align-items: center;
+        margin: 0 6px;
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 17px;
+        letter-spacing: -0.03em;
+        color: var(--white);
+        img {
+          width: 16px;
+          height: 16px;
+          margin-right: 4px;
+        }
+      }
+    }
+  }
+  &__token {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 120%;
+    color: var(--white);
+    font-family: var(--geist-font);
+    img {
+      width: 32px;
+      height: 32px;
+      margin-right: 8px;
+    }
+  }
+
+  &__input {
+    width: calc(50% - 6px);
+    display: flex;
+    input {
+      width: 100%;
+      font-family: var(--geist-font);
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 120%;
+      text-align: right;
+      background: transparent;
+      color: #fff;
+      &::placeholder {
+        color: #8e8e9a;
+      }
+    }
+  }
+  &__limit {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    span {
+      padding: 4px 10px;
+      border: 1px solid rgba(250, 250, 251, 0.1);
+      border-radius: 120px;
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 150%;
+      color: rgba(250, 250, 251, 0.5);
+      cursor: pointer;
+      @include transition;
+      &.active {
+        background: rgba(255, 255, 255, 0.08);
+        color: var(--white);
+        border: 1px solid transparent;
+      }
+    }
+  }
+}

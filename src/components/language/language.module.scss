@@ -1,0 +1,98 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.settings {
+  position: relative;
+  z-index: 1;
+  &__inner {
+    position: relative;
+    background: #06071f;
+    border-radius: 30px;
+    padding: 32px 40px 32px 28px;
+    height: 100%;
+    overflow-y: auto;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+    button {
+      width: 24px;
+      height: 24px;
+      display: flex;
+      cursor: pointer;
+      transition: 0.3s ease;
+      color: var(--white2);
+      &:hover {
+        color: #3e83fe;
+      }
+      svg {
+        width: 100%;
+        height: 100%;
+        transform: scaleX(-1);
+      }
+    }
+    h4 {
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 29px;
+      letter-spacing: -0.03em;
+      color: var(--white2);
+    }
+  }
+
+  &__lang {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    button {
+      font-family: var(--main-font);
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 22px;
+      letter-spacing: -0.03em;
+      color: var(--white2);
+      cursor: pointer;
+      transition: 0.3s ease;
+      margin-bottom: 20px;
+      &:hover {
+        color: #3e83fe;
+      }
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .settings {
+    height: 100%;
+    &::before {
+      border-radius: 0;
+    }
+    &__inner {
+      border-radius: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    &__top {
+      h4 {
+        font-size: 20px;
+        line-height: 24px;
+      }
+    }
+    &__lang {
+      flex: 1;
+      overflow: hidden;
+      overflow-y: auto;
+      padding-top: 5px;
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "english": "English",
+  "spanish": "Spanish",
+  "portuguese": "Portuguese",
+  "language": "Language",
+    "nav": {
+        "home":"Home",
+        "swap":"Swap",
+        "market":"Market",
+        "invest":"Invest",
+        "search": "Search",
+        "search_placeholder": "Search for coins and pools",
+        "connect": "Connect"
+    },
+    "landing": {
+      "hero": {
+        "title_one": "Swap",
+        "title_two": "tokens with true",
+        "title_three": "freedom",
+        "text": "No KYC, no borders. Multichain swaps straight from your wallet — fast, private, and limitless"
+      },
+      "about": {
+          "title": "You trade. You rule.",
+          "description": "KOTAIKO Exchange is the liquidity infrastructure of the KOTAI ecosystem. Connected to Kotai Wallet, Kotai Payments, KotaiBet, and the marketplace. If you're here, you're part of the movement."
+      },
+      "benefits": {
+        "title": "At KOTAIKO Exchangze, you have access to essential tools to operate freely on a daily basis.",
+        "card1": "Compatible with +150 tokens and 20 networks",
+        "card2": "Liquidity pools to generate passive income with operating fees",
+        "card3": "Cross-chain exchanges between different networks without the need for external exchanges",
+        "card4": "Dynamic rate control, ensuring greater competitiveness in transactions"
+      },
+      "who": {
+          "title": "Ready for the Future",
+          "note": "KOTAIKO Exchange is built to evolve, taking multichain DeFi to the next level.",
+          "items": {
+              "advanced_trading": {
+                  "title": "Advanced Trading",
+                  "text": "Unlock pro-level tools with our upcoming advanced trading mode, designed for precision and speed."
+              },
+              "p2p_deals": {
+                  "title": "P2P Deals",
+                  "text": "Trade directly with other users through smart contracts — secure, fast, and without intermediaries."
+              },
+              "ecosystem_liquidity": {
+                  "title": "Ecosystem's Own Liquidity",
+                  "text": "Stronger, fully-backed liquidity from the KOTAI ecosystem."
+              }
+          }
+      },
+        "call": {
+          "title_part1": "KOTAIKO",
+          "title_part2": "Exchange is part of the KOTAI ecosystem",
+          "subtitle": "More than a DEX",
+          "description": "This connection ensures a unified experience and new opportunities for all users.",
+            "wallet": {
+            "title": "KOTAI Wallet —",
+            "text": "direct swaps and quick access to pools"
+          },
+          "payments": {
+              "title": "KOTAI Payments —",
+              "text": "instant liquidity for merchants"
+          },
+          "marketplace": {
+              "title": "KOTAI Marketplace —",
+              "text": "easy conversion to purchases"
+          },
+          "button": "Learn more",
+          "footer_text": "Freedom starts here"
+      },
+      "join": {
+          "email_label": "email"
+      },
+      "footer": {
+        "privacy_policy": "Privacy Policy",
+        "help_center": "Help center",
+        "contact_us": "Contact us",
+        "ecosystem_document": "Ecosystem Document",
+        "copyright": "© 2025 KOTAI Project S.A."
+      }
+    },
+    "swap": {
+      "swap_coin": "Swap Coin",
+      "sell": "Sell",
+      "buy": "Buy",
+      "balance": "Balance",
+      "select": "Select",
+      "select_token": "Select a Token",
+      "tokens_24h": "tokens by 24H volume",
+      "search_placeholder": "Search tokens",
+      "all_networks": "All Networks",
+      "phrases": {
+        "when": "When",
+        "worth": "is worth",
+        "selling": "You are selling",
+        "buying": "You are buying"
+      }
+    },
+    "options": {
+      "options_title": "More options",
+      "swap": "Swap",
+      "limit": "Limit Order",
+      "buy": "Buy with Fiat",
+      "sell": "Sell for Fiat",
+      "settings": "Settings"
+  }
+
+}

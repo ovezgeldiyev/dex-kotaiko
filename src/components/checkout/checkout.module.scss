@@ -1,0 +1,57 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.checkout {
+  p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 150%;
+    margin-top: 24px;
+    text-align: center;
+    color: #d4d4f5;
+  }
+  &__item {
+    padding: 14px 12px;
+    display: flex;
+    @include transition;
+    border-radius: 14px;
+    overflow: hidden;
+    align-items: center;
+    cursor: pointer;
+    &-icon {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      overflow: hidden;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+    &-info {
+      flex: 1;
+      font-family: "Geist";
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 20px;
+      color: #fff;
+
+      margin-left: 16px;
+      span {
+        display: block;
+        color: #00cbe5;
+      }
+    }
+    &.active {
+      background: #3e83fe;
+      .checkout__item-info {
+        color: #00143a !important;
+        span {
+          color: #00143a !important;
+        }
+      }
+    }
+  }
+}

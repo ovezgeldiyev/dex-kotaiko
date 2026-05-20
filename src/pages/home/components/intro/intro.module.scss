@@ -1,0 +1,185 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.intro {
+  position: relative;
+  padding: 50px 0 160px;
+  &__inner {
+    &-title {
+      margin-bottom: 88px;
+      text-align: center;
+      p {
+        max-width: 494px;
+        margin: 0 auto;
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 120%;
+        color: #d4e0f5;
+      }
+    }
+    &-col {
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      position: relative;
+    }
+    &-shape {
+      position: absolute;
+      bottom: 34px;
+      right: 100%;
+      display: flex;
+      width: 570px;
+      pointer-events: none;
+      &.right {
+        right: unset;
+        left: 100%;
+        .intro {
+          &__inner {
+            &-icons {
+              span {
+                &:nth-child(1) {
+                  left: unset;
+                  right: 33%;
+                }
+                &:nth-child(2) {
+                  left: unset;
+                  right: 18%;
+                }
+                &:nth-child(3) {
+                  right: 68.5%;
+                  left: unset;
+                }
+                &:nth-child(4) {
+                  right: 28.8%;
+                  left: unset;
+                }
+                &:nth-child(5) {
+                  right: 57%;
+                  left: unset;
+                }
+              }
+            }
+          }
+        }
+      }
+      & > img {
+        width: 100%;
+      }
+    }
+    &-text {
+      display: none;
+    }
+    &-icons {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      span {
+        position: absolute;
+        width: 80px;
+        height: 80px;
+        display: flex;
+        &:nth-child(1) {
+          top: 0;
+          left: 33%;
+          transform: translateY(-50%);
+        }
+        &:nth-child(2) {
+          top: 12%;
+          left: 18%;
+        }
+        &:nth-child(3) {
+          top: 44%;
+          left: 68.5%;
+        }
+        &:nth-child(4) {
+          top: 60.8%;
+          left: 28.8%;
+        }
+        &:nth-child(5) {
+          bottom: 2%;
+          left: 57%;
+          transform: translateY(50%);
+        }
+        img {
+          width: 100%;
+        }
+      }
+    }
+    h1 {
+      margin-bottom: 24px;
+      color: var(--white);
+    }
+  }
+}
+.animate {
+  width: 100%;
+  &.right {
+    transform: rotateY(180deg);
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .intro {
+    padding: 30px 0 120px;
+    &__inner {
+      &-title {
+        margin-bottom: 60px;
+      }
+      &-shape {
+        width: 500px;
+      }
+    }
+  }
+}
+// 1024px
+@include lg-xlg {
+  .intro {
+    padding: 20px 0 95px;
+    &__inner {
+      &-title {
+        margin-bottom: 40px;
+      }
+      &-shape {
+        width: 420px;
+      }
+      &-icons {
+        span {
+          width: 60px;
+          height: 60px;
+        }
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .intro {
+    &__inner {
+      &-title {
+        margin-bottom: 30px;
+        p {
+          display: none;
+        }
+      }
+      &-shape {
+        display: none;
+      }
+      &-text {
+        padding-top: 50px;
+        display: block;
+        text-align: center;
+        p {
+          width: 80%;
+          margin: 0 auto;
+          font-weight: 600;
+          font-size: 14px;
+          line-height: 150%;
+          color: var(--text-color);
+        }
+      }
+      h1 {
+        margin-bottom: 0;
+      }
+    }
+  }
+}

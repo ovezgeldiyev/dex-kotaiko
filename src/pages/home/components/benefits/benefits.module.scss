@@ -1,0 +1,261 @@
+@use "@/assets/css/components/1-main/mixin" as *;
+.card {
+  box-sizing: border-box;
+  background: linear-gradient(
+    226.05deg,
+    rgba(39, 39, 97, 0.3) -36.67%,
+    rgba(7, 9, 19, 0.3) 117.42%
+  );
+  border-radius: 26px;
+  padding: 32px;
+  position: relative;
+  margin-bottom: 32px;
+  position: relative;
+  &::before {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, #353767 50%, rgba(53, 55, 103, 0) 100%);
+    border-radius: 26px;
+  }
+  &::after {
+    position: absolute;
+    top: 1px;
+    left: 1px;
+    width: calc(100% - 2px);
+    height: calc(100% - 2px);
+    content: "";
+    border-radius: 26px;
+    background: #070922;
+    border-radius: 26px;
+  }
+  &:last-child {
+    margin-bottom: 0;
+  }
+  &__image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    img {
+      width: 100%;
+    }
+    span {
+      width: 100%;
+      padding-bottom: 93%;
+    }
+  }
+  &__slider {
+    width: 100%;
+  }
+  &Token {
+    display: flex !important;
+
+    margin: 0 3px;
+    img {
+      width: 100% !important;
+      // animation: infiniteRotation 10s linear infinite;
+    }
+  }
+  &__content {
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    h4 {
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+  }
+  &.users {
+    height: 356px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    .card {
+      &__image {
+        top: 77px;
+        position: absolute;
+        width: 100%;
+        left: 0;
+      }
+    }
+  }
+  &.shapes {
+    height: 356px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    .card {
+      &__image {
+        top: 10px;
+        position: absolute;
+        width: calc(100% - 60px);
+        left: 30px;
+        img {
+          mix-blend-mode: lighten;
+        }
+      }
+    }
+  }
+  &.cards {
+    .card {
+      &__image {
+        padding: 32px;
+        span {
+          width: 100%;
+          padding-bottom: 100%;
+        }
+      }
+    }
+  }
+  &.list {
+    height: auto;
+    .card {
+      &__image {
+        padding: 16px;
+        margin-bottom: 32px;
+      }
+    }
+  }
+  p {
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 120%;
+    color: var(--text-color);
+  }
+}
+.benefits {
+  padding: 100px 0;
+  position: relative;
+  z-index: 3;
+  &::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -50%);
+    width: 1880px;
+    height: 1880px;
+    background: radial-gradient(
+      50% 50% at 50% 50%,
+      #0b1335 0%,
+      rgba(11, 19, 53, 0) 100%
+    );
+    content: "";
+    pointer-events: none;
+  }
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+  }
+  &__col {
+    width: calc(50% - 16px);
+    display: flex;
+    flex-direction: column;
+  }
+  h4 {
+    margin-bottom: 32px;
+    color: var(--text-color);
+  }
+}
+// 840px
+@include md-lg-extra {
+  .benefits {
+    padding: 70px 0;
+  }
+  .card {
+    padding: 24px;
+    &.list {
+      .card {
+        &__image {
+          padding: 0;
+        }
+      }
+    }
+    p {
+      font-size: 18px;
+      line-height: 140%;
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .benefits {
+    padding: 50px 0 44px;
+    &::before {
+      width: 800px;
+      height: 800px;
+    }
+    &__inner {
+      flex-direction: column;
+    }
+    &__col {
+      width: 100%;
+      margin-bottom: 20px;
+    }
+  }
+  .card {
+    margin-bottom: 20px;
+    &.users {
+      .card {
+        &__image {
+          top: 50px;
+          overflow: hidden;
+          justify-content: flex-start;
+          padding: 0 8px;
+          img {
+            width: 142%;
+          }
+        }
+      }
+    }
+    &.cards {
+      .card {
+        &__image {
+          padding: 16px;
+        }
+      }
+    }
+  }
+}
+// 440px
+@include xxsm-xsm {
+  .card {
+    &.users {
+      height: 250px;
+    }
+    &.shapes {
+      height: 250px;
+    }
+    p {
+      font-size: 14px;
+    }
+  }
+  .benefits {
+    &::before {
+      top: 0;
+      transform: translate(-30%, 0);
+      width: 462px;
+      height: 462px;
+    }
+    h4 {
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 120%;
+      margin-bottom: 26px;
+      text-align: center;
+      padding: 0 14px;
+    }
+  }
+}
+@keyframes infiniteRotation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

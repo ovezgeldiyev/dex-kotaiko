@@ -1,0 +1,287 @@
+<svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="5" cy="5" r="5" fill="#EDF0F4"/>
+<path d="M4.98509 2L4.94531 2.13511V6.05525L4.98509 6.09493L6.80474 5.01932L4.98509 2Z" fill="#343434"/>
+<path d="M4.98376 2L3.16406 5.01932L4.98376 6.09493V4.1922V2Z" fill="#8C8C8C"/>
+<path d="M4.98335 6.43956L4.96094 6.46689V7.86331L4.98335 7.92875L6.80412 5.3645L4.98335 6.43956Z" fill="#3C3C3B"/>
+<path d="M4.98376 7.92875V6.43956L3.16406 5.3645L4.98376 7.92875Z" fill="#8C8C8C"/>
+<path d="M4.98438 6.09487L6.80402 5.01926L4.98438 4.19214V6.09487Z" fill="#141414"/>
+<path d="M3.16406 5.01926L4.98376 6.09487V4.19214L3.16406 5.01926Z" fill="#393939"/>
+<circle cx="17" cy="5" r="5" fill="#136AAD"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M14.2634 3.34912L17.0013 1.75L19.7585 3.34912L19.0142 3.65572L17.0013 2.49705L15.0076 3.65572L14.2634 3.34912ZM14.168 3.50242L15.0076 3.85667V5.84828L17.0013 4.66109L19.0142 5.84828V3.85667L19.8346 3.50242V7.25617L17.0013 5.58996L14.168 7.25617V3.50242ZM15.4751 6.70067L14.8549 7.05491L17.0107 8.33333L19.1666 7.05491L18.5275 6.70067L17.0107 7.58628L15.4751 6.70067Z" fill="white"/>
+<g clip-path="url(#clip0_147_2347)">
+<mask id="mask0_147_2347" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="12" width="10" height="10">
+<path d="M5 22C2.2384 22 0 19.7616 0 17C0 14.2384 2.2384 12 5 12C7.7616 12 10 14.2384 10 17C10 19.7616 7.7616 22 5 22Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_147_2347)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00169 17.0004L-2.07031 16.9568L-2.06391 16.6968L5.00169 17.0004Z" fill="#FEFEFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00039 17.0001L-2.06641 16.7397L-2.05561 16.5229L5.00039 17.0001Z" fill="#FDFEFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.99981 17.0001L-2.05859 16.5665L-2.04259 16.3501L4.99981 17.0001Z" fill="#FCFDFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00263 17L-2.04297 16.3932L-2.02177 16.1772L5.00263 17Z" fill="#FBFCFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00106 17.0002L-2.02734 16.2206L-2.00094 16.0054L5.00106 17.0002Z" fill="#FAFCFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00329 17.0004L-2.00391 16.0488L-1.97231 15.834L5.00329 17.0004Z" fill="#F9FBFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00113 17.0003L-1.98047 15.8767L-1.94367 15.6631L5.00113 17.0003Z" fill="#F8FAFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00278 17.0004L-1.94922 15.706L-1.90722 15.4932L5.00278 17.0004Z" fill="#F7FAFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00043 17.0001L-1.91797 15.5357L-1.87037 15.3237L5.00043 17.0001Z" fill="#F6F9FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00149 17.0002L-1.87891 15.3662L-1.82611 15.1558L5.00149 17.0002Z" fill="#F5F8FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00206 17.0004L-1.83594 15.198L-1.77834 14.9888L5.00206 17.0004Z" fill="#F4F8FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00294 17.0004L-1.78906 15.0308L-1.72586 14.8232L5.00294 17.0004Z" fill="#F3F7FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00332 17.0003L-1.73828 14.8647L-1.66988 14.6587L5.00332 17.0003Z" fill="#F2F6FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.9997 17.0004L-1.6875 14.7L-1.6143 14.4956L4.9997 17.0004Z" fill="#F1F6FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.99949 17.0004L-1.62891 14.5364L-1.55091 14.334L4.99949 17.0004Z" fill="#F0F5FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.99959 17.0002L-1.56641 14.3742L-1.48361 14.1738L4.99959 17.0002Z" fill="#EFF4FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.9996 17L-1.5 14.2136L-1.412 14.0156L4.9996 17Z" fill="#EEF3FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.99951 17.0002L-1.42969 14.0554L-1.33689 13.8594L4.99951 17.0002Z" fill="#EDF3FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.99973 17.0002L-1.35547 13.8986L-1.25787 13.7046L4.99973 17.0002Z" fill="#ECF2FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.99986 17.0002L-1.27734 13.7434L-1.17494 13.5522L4.99986 17.0002Z" fill="#EBF1FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.99989 17.0002L-1.19531 13.5906L-1.08851 13.4014L4.99989 17.0002Z" fill="#EAF1FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00023 17.0002L-1.10938 13.4394L-0.997775 13.2534L5.00023 17.0002Z" fill="#E9F0FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00087 17.0001L-1.01953 13.2905L-0.903531 13.1069L5.00087 17.0001Z" fill="#E8EFFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00182 17.0002L-0.925781 13.1438L-0.804981 12.9634L5.00182 17.0002Z" fill="#E7EFFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00308 17.0003L-0.828125 12.9995L-0.703325 12.8223L5.00308 17.0003Z" fill="#E6EEFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00073 17.0004L-0.730469 12.858L-0.601269 12.6836L5.00073 17.0004Z" fill="#E5EDFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.003 17.0001L-0.625 12.7181L-0.4914 12.5469L5.003 17.0001Z" fill="#E4EDFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00167 17.0005L-0.519531 12.5817L-0.381931 12.4141L5.00167 17.0005Z" fill="#E3ECFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00064 17.0004L-0.410156 12.4476L-0.268556 12.2832L5.00064 17.0004Z" fill="#E2EBFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00073 17L-0.296875 12.3156L-0.151275 12.1548L5.00073 17Z" fill="#E1EBFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00151 17.0003L-0.179688 12.1875L-0.0300875 12.0303L5.00151 17.0003Z" fill="#E0EAFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00301 17.0002L-0.0585938 12.0618L0.0950063 11.9082L5.00301 17.0002Z" fill="#DFE9FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.0009 17.0004L0.0625 11.9388L0.2193 11.7896L5.0009 17.0004Z" fill="#DEE9FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.0003 17.0001L0.1875 11.8189L0.3483 11.6733L5.0003 17.0001Z" fill="#DDE8FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00081 17.0002L0.316406 11.7026L0.480806 11.561L5.00081 17.0002Z" fill="#DCE7FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00202 17.0001L0.449219 11.5893L0.616819 11.4517L5.00202 17.0001Z" fill="#DBE7FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00083 17.0001L0.582031 11.4789L0.753231 11.3457L5.00083 17.0001Z" fill="#DAE6FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00075 17.0004L0.71875 11.3724L0.89315 11.2432L5.00075 17.0004Z" fill="#D9E5FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00177 17L0.859375 11.2688L1.03658 11.144L5.00177 17Z" fill="#D8E5FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.0008 17.0004L1 11.1692L1.1804 11.0488L5.0008 17.0004Z" fill="#D7E4FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00093 17.0001L1.14453 11.0725L1.32813 10.9565L5.00093 17.0001Z" fill="#D6E3FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00257 17.0002L1.29297 10.9798L1.47897 10.8682L5.00257 17.0002Z" fill="#D5E3FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00221 17.0001L1.44141 10.8905L1.63021 10.7837L5.00221 17.0001Z" fill="#D4E2FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00335 17.0002L1.59375 10.805L1.78495 10.7026L5.00335 17.0002Z" fill="#D3E1FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00289 17.0004L1.74609 10.7232L1.94009 10.626L5.00289 17.0004Z" fill="#D2E0FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00004 17.0003L1.89844 10.6451L2.09444 10.5527L5.00004 17.0003Z" fill="#D1E0FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00339 17.0001L2.05859 10.5709L2.25699 10.4829L5.00339 17.0001Z" fill="#D0DFFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00124 17.0003L2.21484 10.5007L2.41564 10.4175L5.00124 17.0003Z" fill="#CFDEFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.001 17.0004L2.375 10.4344L2.5778 10.3564L5.001 17.0004Z" fill="#CEDEFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00306 17.0004L2.53906 10.372L2.74346 10.2988L5.00306 17.0004Z" fill="#CDDDFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.99962 17.0004L2.69922 10.3132L2.90522 10.2456L4.99962 17.0004Z" fill="#CCDCFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00279 17.0002L2.86719 10.2586L3.07479 10.1958L5.00279 17.0002Z" fill="#CBDCFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00085 17L3.03125 10.208L3.24045 10.1504L5.00085 17Z" fill="#CADBFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00162 17.0002L3.19922 10.1622L3.40962 10.1094L5.00162 17.0002Z" fill="#C9DAFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00119 17.0004L3.36719 10.12L3.57879 10.0728L5.00119 17.0004Z" fill="#C8DAFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.99956 17.0004L3.53516 10.082L3.74756 10.04L4.99956 17.0004Z" fill="#C7D9FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00143 17.0004L3.70703 10.0484L3.92063 10.0112L5.00143 17.0004Z" fill="#C6D8FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00251 17.0004L3.87891 10.0188L4.09371 9.98682L5.00251 17.0004Z" fill="#C5D8FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00238 17.0004L4.05078 9.9932L4.26598 9.9668L5.00238 17.0004Z" fill="#C4D7FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00226 17.0003L4.22266 9.97188L4.43866 9.95068L5.00226 17.0003Z" fill="#C3D6FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00133 17.0001L4.39453 9.95448L4.61093 9.93848L5.00133 17.0001Z" fill="#C2D6FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00001 17.0004L4.56641 9.94204L4.78321 9.93164L5.00001 17.0004Z" fill="#C1D5FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00259 17.0002L4.74219 9.93342L4.95899 9.92822L5.00259 17.0002Z" fill="#C0D4FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00086 17.0004L4.91406 9.9292H5.13086L5.00086 17.0004Z" fill="#BFD4FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L5.0868 9.9292L5.3036 9.9348L5 17.0004Z" fill="#BED3FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L5.2604 9.93359L5.4768 9.94439L5 17.0004Z" fill="#BDD2FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0003L5.4336 9.94189L5.65 9.95789L5 17.0003Z" fill="#BCD2FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0002L5.6068 9.95459L5.8228 9.97579L5 17.0002Z" fill="#BBD1FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0001L5.7792 9.97168L5.9948 9.99808L5 17.0001Z" fill="#BAD0FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L5.9516 9.99316L6.1664 10.0248L5 17.0004Z" fill="#B9D0FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0002L6.1232 10.0186L6.3372 10.0554L5 17.0002Z" fill="#B8CFFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0003L6.2944 10.0483L6.5072 10.0903L5 17.0003Z" fill="#B7CEFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L6.4644 10.082L6.6764 10.1296L5 17.0004Z" fill="#B6CDFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L6.634 10.1196L6.8444 10.1724L5 17Z" fill="#B5CDFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0001L6.8024 10.1621L7.0112 10.2197L5 17.0001Z" fill="#B4CCFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L6.9696 10.208L7.1772 10.2712L5 17Z" fill="#B3CBFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L7.1356 10.2588L7.3416 10.3272L5 17.0004Z" fill="#B2CBFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0002L7.3004 10.313L7.5048 10.3862L5 17.0002Z" fill="#B1CAFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L7.464 10.3716L7.6664 10.4496L5 17Z" fill="#B0C9FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0001L7.6256 10.4341L7.8264 10.5169L5 17.0001Z" fill="#AFC9FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0001L7.786 10.5005L7.9844 10.5885L5 17.0001Z" fill="#AEC8FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L7.9448 10.5708L8.1408 10.6636L5 17Z" fill="#ADC7FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0002L8.1016 10.645L8.2956 10.7426L5 17.0002Z" fill="#ACC7FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0003L8.2568 10.7231L8.448 10.8255L5 17.0003Z" fill="#ABC6FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L8.4096 10.8052L8.5988 10.912L5 17.0004Z" fill="#AAC5FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0002L8.5608 10.8906L8.7468 11.0022L5 17.0002Z" fill="#A9C5FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L8.7096 10.98L8.8928 11.096L5 17.0004Z" fill="#A8C4FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L8.8564 11.0728L9.0368 11.1936L5 17.0004Z" fill="#A7C3FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0001L9.0008 11.1689L9.178 11.2937L5 17.0001Z" fill="#A6C3FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0002L9.1424 11.269L9.3168 11.3982L5 17.0002Z" fill="#A5C2FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0001L9.282 11.3721L9.4528 11.5057L5 17.0001Z" fill="#A4C1FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0002L9.4188 11.479L9.5864 11.6166L5 17.0002Z" fill="#A3C1FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0002L9.5528 11.5894L9.7172 11.731L5 17.0002Z" fill="#A2C0FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0002L9.6844 11.7026L9.8452 11.8482L5 17.0002Z" fill="#A1BFFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L9.8128 11.8188L9.97 11.9684L5 17Z" fill="#A0BFFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0001L9.9384 11.9385L10.092 12.0921L5 17.0001Z" fill="#9FBEFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L10.0612 12.062L10.2108 12.2188L5 17.0004Z" fill="#9EBDFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0003L10.1812 12.1875L10.3268 12.3483L5 17.0003Z" fill="#9DBDFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0003L10.2976 12.3159L10.4392 12.4803L5 17.0003Z" fill="#9CBCFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0001L10.4108 12.4473L10.5484 12.6149L5 17.0001Z" fill="#9BBBFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0003L10.5212 12.5815L10.6544 12.7527L5 17.0003Z" fill="#9ABAFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0003L10.628 12.7183L10.7572 12.8927L5 17.0003Z" fill="#99BAFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0003L10.7312 12.8579L10.856 13.0351L5 17.0003Z" fill="#98B9FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0003L10.8312 12.9995L10.9516 13.1799L5 17.0003Z" fill="#97B8FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L10.9276 13.144L11.0436 13.3276L5 17.0004Z" fill="#96B8FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0001L11.0204 13.2905L11.132 13.4765L5 17.0001Z" fill="#95B7FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0003L11.1096 13.4395L11.2164 13.6283L5 17.0003Z" fill="#94B6FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L11.1952 13.5908L11.2972 13.782L5 17.0004Z" fill="#93B6FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0005L11.2768 13.7437L11.3744 13.9377L5 17.0005Z" fill="#92B5FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.3552 13.8984L11.4476 14.0944L5 17Z" fill="#91B4FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0005L11.4292 14.0557L11.5172 14.2541L5 17.0005Z" fill="#90B4FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0003L11.4996 14.2139L11.5824 14.4147L5 17.0003Z" fill="#8FB3FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.566 14.374L11.644 14.5768L5 17Z" fill="#8EB2FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0001L11.6284 14.5361L11.7016 14.7405L5 17.0001Z" fill="#8DB2FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0001L11.6868 14.6997L11.7548 14.9057L5 17.0001Z" fill="#8CB1FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0003L11.7412 14.8647L11.8044 15.0723L5 17.0003Z" fill="#8BB0FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L11.7916 15.0308L11.8496 15.24L5 17.0004Z" fill="#8AB0FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0002L11.838 15.1978L11.8908 15.4082L5 17.0002Z" fill="#89AFFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0002L11.8804 15.3662L11.9276 15.5778L5 17.0002Z" fill="#88AEFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.918 15.5356L11.9604 15.748L5 17Z" fill="#87AEFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0005L11.952 15.7061L11.9892 15.9197L5 17.0005Z" fill="#86ADFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0001L11.9816 15.8765L12.0136 16.0913L5 17.0001Z" fill="#85ACFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L12.0072 16.0488L12.0336 16.264L5 17.0004Z" fill="#84ACFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0003L12.0284 16.2207L12.0496 16.4367L5 17.0003Z" fill="#83ABFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L12.0456 16.3936L12.0616 16.61L5 17.0004Z" fill="#82AAFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L12.0584 16.5664L12.0688 16.7832L5 17Z" fill="#81AAFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0001L12.0668 16.7397L12.072 16.9565L5 17.0001Z" fill="#80A9FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17.0004L12.0708 16.9136V17.1304L5 17.0004Z" fill="#7FA8FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L12.0708 17.0868L12.0656 17.3036L5 17Z" fill="#7EA7FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L12.0668 17.2604L12.056 17.4768L5 17Z" fill="#7DA7FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L12.0584 17.4336L12.0424 17.65L5 17Z" fill="#7CA6FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L12.0456 17.6068L12.0244 17.8228L5 17Z" fill="#7BA5FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L12.0284 17.7792L12.002 17.9948L5 17Z" fill="#7AA5FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L12.0072 17.9516L11.9752 18.1664L5 17Z" fill="#79A4FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.9816 18.1232L11.9448 18.3372L5 17Z" fill="#78A3FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.952 18.2944L11.9096 18.5072L5 17Z" fill="#77A3FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.918 18.4644L11.8708 18.6764L5 17Z" fill="#76A2FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.8804 18.634L11.8276 18.8444L5 17Z" fill="#75A1FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.838 18.8024L11.7804 19.0112L5 17Z" fill="#74A1FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.7916 18.9696L11.7288 19.1772L5 17Z" fill="#73A0FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.7412 19.1356L11.6732 19.3416L5 17Z" fill="#729FFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.6868 19.3004L11.614 19.5048L5 17Z" fill="#719FFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.6284 19.464L11.5504 19.6664L5 17Z" fill="#709EFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.566 19.6256L11.4828 19.8264L5 17Z" fill="#6F9DFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.4996 19.786L11.4116 19.9844L5 17Z" fill="#6E9DFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.4292 19.9448L11.3364 20.1408L5 17Z" fill="#6D9CFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.3552 20.1016L11.2576 20.2956L5 17Z" fill="#6C9BFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.2768 20.2568L11.1748 20.448L5 17Z" fill="#6B9BFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.1952 20.4096L11.0884 20.5988L5 17Z" fill="#6A9AFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.1096 20.5608L10.998 20.7468L5 17Z" fill="#6999FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L11.0204 20.7096L10.9044 20.8928L5 17Z" fill="#6899FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L10.9276 20.8564L10.8068 21.0368L5 17Z" fill="#6798FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L10.8312 21.0008L10.7064 21.178L5 17Z" fill="#6697FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L10.7312 21.1424L10.602 21.3168L5 17Z" fill="#6597FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L10.628 21.282L10.4944 21.4528L5 17Z" fill="#6496FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L10.5212 21.4188L10.3836 21.5864L5 17Z" fill="#6395FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L10.4108 21.5528L10.2692 21.7172L5 17Z" fill="#6294FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L10.2976 21.6844L10.152 21.8452L5 17Z" fill="#6194FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L10.1812 21.8128L10.0316 21.97L5 17Z" fill="#6093FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L10.0612 21.9384L9.908 22.092L5 17Z" fill="#5F92FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L9.9384 22.0612L9.7816 22.2108L5 17Z" fill="#5E92FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L9.8128 22.1812L9.652 22.3268L5 17Z" fill="#5D91FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L9.6844 22.2976L9.52 22.4392L5 17Z" fill="#5C90FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L9.5528 22.4108L9.3852 22.5484L5 17Z" fill="#5B90FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L9.4188 22.5212L9.2476 22.6544L5 17Z" fill="#5A8FFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L9.282 22.628L9.1076 22.7572L5 17Z" fill="#598EFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L9.1424 22.7312L8.9652 22.856L5 17Z" fill="#588EFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L9.0008 22.8312L8.82 22.9516L5 17Z" fill="#578DFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L8.8564 22.9276L8.6728 23.0436L5 17Z" fill="#568CFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L8.7096 23.0204L8.5236 23.132L5 17Z" fill="#558CFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L8.5608 23.1096L8.372 23.2164L5 17Z" fill="#548BFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L8.4096 23.1952L8.2184 23.2972L5 17Z" fill="#538AFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L8.2568 23.2768L8.0628 23.3744L5 17Z" fill="#528AFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L8.1016 23.3552L7.9056 23.4476L5 17Z" fill="#5189FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L7.9448 23.4292L7.7464 23.5172L5 17Z" fill="#5088FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L7.786 23.4996L7.5856 23.5824L5 17Z" fill="#4F88FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L7.6256 23.566L7.4232 23.644L5 17Z" fill="#4E87FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L7.464 23.6284L7.2596 23.7016L5 17Z" fill="#4D86FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L7.3004 23.6868L7.0944 23.7548L5 17Z" fill="#4C86FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L7.1356 23.7412L6.928 23.8044L5 17Z" fill="#4B85FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L6.9696 23.7916L6.7604 23.8496L5 17Z" fill="#4A84FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L6.8024 23.838L6.5916 23.8908L5 17Z" fill="#4984FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L6.634 23.8804L6.4224 23.9276L5 17Z" fill="#4883FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L6.4644 23.918L6.2516 23.9604L5 17Z" fill="#4782FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L6.2944 23.952L6.0808 23.9892L5 17Z" fill="#4681FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L6.1232 23.9816L5.9088 24.0136L5 17Z" fill="#4581FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L5.9516 24.0072L5.7364 24.0336L5 17Z" fill="#4480FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L5.7792 24.0284L5.5636 24.0496L5 17Z" fill="#437FFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L5.6068 24.0456L5.3904 24.0616L5 17Z" fill="#427FFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L5.4336 24.0584L5.2168 24.0688L5 17Z" fill="#417EFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 17L5.2604 24.0668L5.0432 24.072L5 17Z" fill="#407DFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00149 17L5.08829 24.0708H4.87109L5.00149 17Z" fill="#3F7DFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00282 17L4.91602 24.0708L4.69922 24.0656L5.00282 17Z" fill="#3E7CFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00064 17L4.74024 24.0668L4.52344 24.056L5.00064 17Z" fill="#3D7BFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00156 17L4.56796 24.0584L4.35156 24.0424L5.00156 17Z" fill="#3C7BFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00249 17L4.39569 24.0456L4.17969 24.0244L5.00249 17Z" fill="#3B7AFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00261 17L4.22301 24.0284L4.00781 24.002L5.00261 17Z" fill="#3A79FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00234 17L4.05074 24.0072L3.83594 23.9752L5.00234 17Z" fill="#3979FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00126 17L3.87766 23.9816L3.66406 23.9448L5.00126 17Z" fill="#3878FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00329 17L3.70889 23.952L3.49609 23.9096L5.00329 17Z" fill="#3777FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00062 17L3.53622 23.918L3.32422 23.8708L5.00062 17Z" fill="#3677FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00065 17L3.36665 23.8804L3.15625 23.8276L5.00065 17Z" fill="#3576FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.99988 17L3.19748 23.838L2.98828 23.7804L4.99988 17Z" fill="#3475FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00142 17L3.03182 23.7916L2.82422 23.7288L5.00142 17Z" fill="#3375FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00176 17L2.86616 23.7412L2.66016 23.6732L5.00176 17Z" fill="#3274FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00089 17L2.70049 23.6868L2.49609 23.614L5.00089 17Z" fill="#3173FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00234 17L2.53834 23.6284L2.33594 23.5504L5.00234 17Z" fill="#3073FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00218 17L2.37618 23.566L2.17578 23.4828L5.00218 17Z" fill="#2F72FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00002 17L2.21363 23.4996L2.01562 23.4116L5.00002 17Z" fill="#2E71FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00018 17L2.05538 23.4292L1.85938 23.3364L5.00018 17Z" fill="#2D71FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00263 17L1.90103 23.3552L1.70703 23.2576L5.00263 17Z" fill="#2C70FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00269 17L1.74589 23.2768L1.55469 23.1748L5.00269 17Z" fill="#2B6FFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00114 17L1.59154 23.1952L1.40234 23.0884L5.00114 17Z" fill="#2A6EFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00071 17L1.43991 23.1096L1.25391 22.998L5.00071 17Z" fill="#296EFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00258 17L1.29297 23.0204L1.10938 22.9044L5.00258 17Z" fill="#286DFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00164 17L1.14524 22.9276L0.964844 22.8068L5.00164 17Z" fill="#276CFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00222 17L1.00142 22.8312L0.824219 22.7064L5.00222 17Z" fill="#266CFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00039 17L0.857994 22.7312L0.683594 22.602L5.00039 17Z" fill="#256BFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00008 17L0.718075 22.628L0.546875 22.4944L5.00008 17Z" fill="#246AFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00046 17L0.581663 22.5212L0.414062 22.3836L5.00046 17Z" fill="#236AFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00236 17L0.449556 22.4108L0.285156 22.2692L5.00236 17Z" fill="#2269FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00145 17L0.31705 22.2976L0.15625 22.152L5.00145 17Z" fill="#2168FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00125 17L0.18845 22.1812L0.03125 22.0316L5.00125 17Z" fill="#2068FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00216 17L0.0637563 22.0612L-0.0898438 21.908L5.00216 17Z" fill="#1F67FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.99986 17L-0.0617375 21.9384L-0.210938 21.7816L4.99986 17Z" fill="#1E66FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00258 17L-0.178619 21.8128L-0.324219 21.652L5.00258 17Z" fill="#1D66FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.0017 17L-0.2959 21.6844L-0.4375 21.52L5.0017 17Z" fill="#1C65FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00152 17L-0.409275 21.5528L-0.546875 21.3852L5.00152 17Z" fill="#1B64FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00206 17L-0.519144 21.4188L-0.652344 21.2476L5.00206 17Z" fill="#1A64FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00329 17L-0.624706 21.282L-0.753906 21.1076L5.00329 17Z" fill="#1963FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00053 17L-0.730669 21.1424L-0.855469 20.9652L5.00053 17Z" fill="#1862FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00238 17L-0.828819 21.0008L-0.949219 20.82L5.00238 17Z" fill="#1762FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00063 17L-0.926969 20.8564L-1.04297 20.6728L5.00063 17Z" fill="#1661FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00309 17L-1.01731 20.7096L-1.12891 20.5236L5.00309 17Z" fill="#1560FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00156 17L-1.10804 20.5608L-1.21484 20.372L5.00156 17Z" fill="#1460FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00073 17L-1.19447 20.4096L-1.29688 20.2184L5.00073 17Z" fill="#135FFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00331 17L-1.27389 20.2568L-1.37109 20.0628L5.00331 17Z" fill="#125EFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00229 17L-1.35291 20.1016L-1.44531 19.9056L5.00229 17Z" fill="#115EFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00158 17L-1.42762 19.9448L-1.51562 19.7464L5.00158 17Z" fill="#105DFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00077 17L-1.49883 19.786L-1.58203 19.5856L5.00077 17Z" fill="#0F5CFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00337 17L-1.56263 19.6256L-1.64062 19.4232L5.00337 17Z" fill="#0E5BFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00238 17L-1.62602 19.464L-1.69922 19.2596L5.00238 17Z" fill="#0D5BFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00089 17L-1.68631 19.3004L-1.75391 19.0944L5.00089 17Z" fill="#0C5AFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.99971 17L-1.74189 19.1356L-1.80469 18.928L4.99971 17Z" fill="#0B59FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00194 17L-1.79006 18.9696L-1.84766 18.7604L5.00194 17Z" fill="#0A59FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00017 17L-1.83782 18.8024L-1.89062 18.5916L5.00017 17Z" fill="#0958FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00182 17L-1.87858 18.634L-1.92578 18.4224L5.00182 17Z" fill="#0857FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00337 17L-1.91503 18.4644L-1.95703 18.2516L5.00337 17Z" fill="#0757FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00092 17L-1.95108 18.2944L-1.98828 18.0808L5.00092 17Z" fill="#0656FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00188 17L-1.97972 18.1232L-2.01172 17.9088L5.00188 17Z" fill="#0555FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00235 17L-2.00485 17.9516L-2.03125 17.7364L5.00235 17Z" fill="#0455FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00273 17L-2.02567 17.7792L-2.04688 17.5636L5.00273 17Z" fill="#0354FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00301 17L-2.04259 17.6068L-2.05859 17.3904L5.00301 17Z" fill="#0253FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00239 17L-2.05601 17.4336L-2.06641 17.2168L5.00239 17Z" fill="#0153FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00169 17L-2.06511 17.2604L-2.07031 17.0432L5.00169 17Z" fill="#0052FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.00089 17.0004L-2.07031 17.0872V16.9136L5.00089 17.0004Z" fill="white"/>
+</g>
+</g>
+<g clip-path="url(#clip1_147_2347)">
+<path d="M17 22C19.7614 22 22 19.7614 22 17C22 14.2386 19.7614 12 17 12C14.2386 12 12 14.2386 12 17C12 19.7614 14.2386 22 17 22Z" fill="#FF0420"/>
+<path d="M15.5413 18.328C15.2433 18.328 14.9993 18.258 14.8093 18.118C14.6213 17.976 14.5273 17.772 14.5273 17.51C14.5273 17.454 14.5333 17.388 14.5453 17.308C14.5773 17.128 14.6233 16.912 14.6833 16.658C14.8533 15.97 15.2933 15.626 16.0013 15.626C16.1933 15.626 16.3673 15.658 16.5193 15.724C16.6713 15.786 16.7913 15.882 16.8793 16.01C16.9673 16.136 17.0113 16.286 17.0113 16.46C17.0113 16.512 17.0053 16.578 16.9933 16.658C16.9553 16.88 16.9113 17.098 16.8573 17.308C16.7693 17.65 16.6193 17.908 16.4033 18.078C16.1893 18.246 15.9013 18.328 15.5413 18.328ZM15.5953 17.788C15.7353 17.788 15.8533 17.746 15.9513 17.664C16.0513 17.582 16.1233 17.456 16.1653 17.284C16.2233 17.048 16.2673 16.844 16.2973 16.668C16.3073 16.616 16.3133 16.562 16.3133 16.506C16.3133 16.278 16.1953 16.164 15.9573 16.164C15.8173 16.164 15.6973 16.206 15.5973 16.288C15.4993 16.37 15.4293 16.496 15.3873 16.668C15.3413 16.836 15.2973 17.04 15.2513 17.284C15.2413 17.334 15.2353 17.386 15.2353 17.442C15.2333 17.674 15.3553 17.788 15.5953 17.788Z" fill="white"/>
+<path d="M17.1869 18.2921C17.1589 18.2921 17.1389 18.2841 17.1229 18.2661C17.1109 18.2461 17.1069 18.2241 17.1109 18.1981L17.6289 15.7581C17.6329 15.7301 17.6469 15.7081 17.6709 15.6901C17.6929 15.6721 17.7169 15.6641 17.7429 15.6641H18.7409C19.0189 15.6641 19.2409 15.7221 19.4089 15.8361C19.5789 15.9521 19.6649 16.1181 19.6649 16.3361C19.6649 16.3981 19.6569 16.4641 19.6429 16.5321C19.5809 16.8201 19.4549 17.0321 19.2629 17.1701C19.0749 17.3081 18.8169 17.3761 18.4889 17.3761H17.9829L17.8109 18.1981C17.8049 18.2261 17.7929 18.2481 17.7689 18.2661C17.7469 18.2841 17.7229 18.2921 17.6969 18.2921H17.1869ZM18.5149 16.8581C18.6209 16.8581 18.7109 16.8301 18.7889 16.7721C18.8689 16.7141 18.9209 16.6321 18.9469 16.5241C18.9549 16.4821 18.9589 16.4441 18.9589 16.4121C18.9589 16.3401 18.9369 16.2841 18.8949 16.2461C18.8529 16.2061 18.7789 16.1861 18.6769 16.1861H18.2269L18.0849 16.8581H18.5149Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_147_2347">
+<rect width="10" height="10" fill="white" transform="translate(0 12)"/>
+</clipPath>
+<clipPath id="clip1_147_2347">
+<rect width="10" height="10" fill="white" transform="translate(12 12)"/>
+</clipPath>
+</defs>
+</svg>

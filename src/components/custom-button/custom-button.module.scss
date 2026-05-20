@@ -1,0 +1,128 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.button {
+  font-family: var(--main-font);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  text-align: center;
+  justify-content: center;
+  display: inline-flex;
+  align-items: center;
+  padding: 14px 32px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  cursor: pointer;
+  @include transition;
+  &:hover {
+    opacity: 0.8;
+  }
+  &.primary {
+    color: var(--white);
+    position: relative;
+    background: linear-gradient(85.22deg, #357cff -2%, #80b7f9 98.37%);
+    &::before {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      content: "";
+      transform: translate(-50%, -50%);
+      background: linear-gradient(85.22deg, #80b7f9 -2%, #80b7f9 98.37%);
+      border-radius: 10px;
+      pointer-events: none;
+      opacity: 0;
+      transition: 0.3s ease;
+    }
+    &:hover {
+      opacity: 1;
+      &::before {
+        opacity: 1;
+      }
+      span {
+        &::before {
+          opacity: 1;
+        }
+      }
+    }
+    span {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+    }
+  }
+  &.secondary {
+    color: #00122a;
+    padding: 12px 20px;
+    background: var(--white2);
+    border-radius: 120px;
+    position: relative;
+    &:hover {
+      background: #357cff;
+      color: var(--white);
+      opacity: 1;
+    }
+  }
+  &.dark {
+    padding: 12px 20px;
+    border-radius: 120px;
+    font-weight: 400;
+    color: var(--white2);
+    position: relative;
+    &:hover {
+      opacity: 1;
+      &::after {
+        background: #11132f60;
+      }
+    }
+    &::before {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: calc(100% + 2px);
+      height: calc(100% + 2px);
+      content: "";
+      transform: translate(-50%, -50%);
+      background: linear-gradient(180deg, #353767 0%, #6a6dcd00 100%);
+      border-radius: 120px;
+      pointer-events: none;
+      transition: 0.3s ease;
+    }
+    &::after {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      content: "";
+      transform: translate(-50%, -50%);
+      background: #11132f;
+      border-radius: 120px;
+      pointer-events: none;
+      transition: 0.3s ease;
+    }
+    span {
+      position: relative;
+      z-index: 2;
+    }
+  }
+  &:disabled {
+    pointer-events: none;
+    mix-blend-mode: luminosity;
+  }
+  svg {
+    width: 24px;
+    height: 24px;
+    margin-left: 10px;
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .button {
+    font-size: 16px;
+  }
+}
+// 1024px
+@include xxxlg-xxxxlg {
+}

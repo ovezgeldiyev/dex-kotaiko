@@ -1,0 +1,107 @@
+{
+  "english": "Inglês",
+  "spanish": "Espanhol",
+  "portuguese": "Português",
+  "language": "Idioma",
+  "nav": {
+    "home": "Início",
+    "swap": "Trocar",
+    "market": "Mercado",
+    "invest": "Investir",
+    "search": "Buscar",
+    "search_placeholder": "Buscar moedas e pools",
+    "connect": "Conectar"
+  },
+  "landing": {
+    "hero": {
+      "title_one": "Troque",
+      "title_two": "tokens com verdadeira",
+      "title_three": "liberdade",
+      "text": "Sem KYC, sem fronteiras. Trocas multichain direto da sua carteira — rápido, privado e ilimitado"
+    },
+    "about": {
+      "title": "Você negocia. Você manda.",
+      "description": "KOTAIKO Exchange é a infraestrutura de liquidez do ecossistema KOTAI. Conectado à Kotai Wallet, Kotai Payments, KotaiBet e ao marketplace. Se você está aqui, faz parte do movimento."
+    },
+    "benefits": {
+      "title": "No KOTAIKO Exchange, você tem acesso a ferramentas essenciais para operar livremente no dia a dia.",
+      "card1": "Compatível com mais de 150 tokens e 20 redes",
+      "card2": "Pools de liquidez para gerar renda passiva com taxas operacionais",
+      "card3": "Trocas cross-chain entre diferentes redes sem necessidade de exchanges externas",
+      "card4": "Controle dinâmico de taxas, garantindo maior competitividade nas transações"
+    },
+    "who": {
+      "title": "Pronto para o Futuro",
+      "note": "KOTAIKO Exchange foi construído para evoluir, levando o DeFi multichain para o próximo nível.",
+      "items": {
+        "advanced_trading": {
+          "title": "Trading Avançado",
+          "text": "Desbloqueie ferramentas profissionais com nosso próximo modo avançado de trading, projetado para precisão e velocidade."
+        },
+        "p2p_deals": {
+          "title": "Negócios P2P",
+          "text": "Negocie diretamente com outros usuários através de contratos inteligentes — seguro, rápido e sem intermediários."
+        },
+        "ecosystem_liquidity": {
+          "title": "Liquidez Própria do Ecossistema",
+          "text": "Liquidez mais forte e totalmente garantida pelo ecossistema KOTAI."
+        }
+      }
+    },
+    "call": {
+      "title_part1": "KOTAIKO",
+      "title_part2": "Exchange faz parte do ecossistema KOTAI",
+      "subtitle": "Mais que um DEX",
+      "description": "Essa conexão garante uma experiência unificada e novas oportunidades para todos os usuários.",
+      "wallet": {
+        "title": "KOTAI Wallet —",
+        "text": "trocas diretas e acesso rápido a pools"
+      },
+      "payments": {
+        "title": "KOTAI Payments —",
+        "text": "liquidez instantânea para comerciantes"
+      },
+      "marketplace": {
+        "title": "KOTAI Marketplace —",
+        "text": "conversão fácil para compras"
+      },
+      "button": "Saiba mais",
+      "footer_text": "A liberdade começa aqui"
+    },
+    "join": {
+      "email_label": "email"
+    },
+    "footer": {
+      "privacy_policy": "Política de Privacidade",
+      "help_center": "Central de Ajuda",
+      "contact_us": "Contate-nos",
+      "ecosystem_document": "Documento do Ecossistema",
+      "copyright": "© 2025 KOTAI Project S.A."
+    }
+  },
+  "swap": {
+    "swap_coin": "Trocar moeda",
+    "sell": "Vender",
+    "buy": "Comprar",
+    "balance": "Saldo",
+    "select": "Selecionar",
+    "select_token": "Selecione um token",
+    "tokens_24h": "tokens por volume 24H",
+    "search_placeholder": "Buscar tokens",
+    "all_networks": "Todas as redes",
+    "phrases": {
+      "when": "Quando",
+      "worth": "vale",
+      "selling": "Você está vendendo",
+      "buying": "Você está comprando"
+    }
+  },
+  "options": {
+    "options_title": "Mais opções",
+    "swap": "Trocar",
+    "limit": "Ordem Limitada",
+    "buy": "Comprar com Fiat",
+    "sell": "Vender por Fiat",
+    "settings": "Configurações"
+  }
+}

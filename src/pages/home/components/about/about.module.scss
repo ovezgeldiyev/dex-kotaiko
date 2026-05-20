@@ -1,0 +1,169 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.about {
+  padding: 75px 0;
+  position: relative;
+  z-index: 4;
+  &__inner {
+    border-radius: 40px;
+    position: relative;
+    overflow: hidden;
+    background: rgba(16, 17, 43, 0.2);
+    border: 1px solid #272951;
+    &-shadow {
+      width: 600px;
+      height: 600px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      top: -35%;
+      left: -12%;
+      transform: rotate(30deg);
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+    &-row {
+      display: flex;
+      &.withVideo {
+        margin-bottom: 240px;
+      }
+    }
+    &-image {
+      width: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      span {
+        width: 100%;
+        padding-bottom: 67%;
+      }
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+
+        mix-blend-mode: color-dodge;
+      }
+    }
+    &-text {
+      max-width: 524px;
+      p {
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 120%;
+        color: var(--text-color);
+      }
+    }
+    &-content {
+      width: 50%;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      position: relative;
+      flex-direction: column;
+      z-index: 1;
+      padding: 30px;
+      h2 {
+        margin-bottom: 18px;
+      }
+    }
+  }
+}
+.video {
+  background: linear-gradient(45deg, #9697dd 0%, #3f84fa 50%, #131b3b 100%);
+  border-radius: 26px;
+  padding: 20px;
+  max-width: 932px;
+  margin: -240px auto 0 auto;
+  position: relative;
+  z-index: 1;
+  &__outer {
+    padding: 0 30px;
+  }
+  &__inner {
+    position: relative;
+    padding-bottom: 56.25%;
+    background: #06060a;
+    border-radius: 10px;
+    overflow: hidden;
+    iframe {
+      position: absolute;
+      content: "";
+      top: 0;
+      left: 9;
+      width: 100%;
+      height: 100%;
+    }
+  }
+}
+// 1024px
+@include lg-xlg {
+  .about {
+    padding: 50px 0;
+    &__inner {
+      &-shadow {
+        width: 450px;
+        height: 450px;
+      }
+      &-text {
+        p {
+          font-size: 20px;
+          line-height: 140%;
+        }
+      }
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .about {
+    &__inner {
+    }
+  }
+}
+// 650px
+@include sm-md-extra {
+  .video {
+    padding: 10px;
+    border-radius: 9px;
+    margin-top: -180px;
+    &__inner {
+      border-radius: 6px;
+    }
+  }
+  .about {
+    &__inner {
+      &-row {
+        flex-direction: column;
+        &.withVideo {
+          margin-bottom: 120px;
+        }
+      }
+      &-shadow {
+        width: 540px;
+        height: 540px;
+      }
+      &-image {
+        width: 100%;
+      }
+      &-content {
+        padding: 36px 16px;
+        width: 100%;
+      }
+      &-text {
+        h2 {
+          margin-bottom: 15px;
+        }
+        p {
+          font-weight: 600;
+          font-size: 14px;
+          line-height: 150%;
+        }
+      }
+    }
+  }
+}
